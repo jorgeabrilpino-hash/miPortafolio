@@ -70,25 +70,60 @@ function initMotion() {
     scrollTrigger: { trigger: '.hero', start: 'center center', end: 'bottom top', scrub: true },
   });
 
-  // Generic reveals, batched so siblings stagger together
+  // Planets: slow float + orbit drift, then scroll-linked parallax (transforms only)
+  const floats = [
+    ['.planet--a', { y: -18, x: 10, rotate: 2 }, 7],
+    ['.planet--b', { y: 22, x: -14 }, 9],
+    ['.planet--c', { y: -16, x: 10 }, 6],
+    ['.planet--d', { y: 14, x: -8 }, 11],
+  ];
+  floats.forEach(([sel, vars, dur]) => {
+    gsap.to(sel, { ...vars, duration: dur, ease: 'sine.inOut', yoyo: true, repeat: -1 });
+  });
+  gsap.to('.orbit--a', { rotate: 360, duration: 120, ease: 'none', repeat: -1 });
+  gsap.to('.orbit--b', { rotate: -360, duration: 90, ease: 'none', repeat: -1 });
+  const heroScroll = { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: 0.6 };
+  gsap.to('.planet--a', { yPercent: 60, scale: 1.25, ease: 'none', scrollTrigger: heroScroll });
+  gsap.to('.planet--b', { yPercent: -80, xPercent: 40, ease: 'none', scrollTrigger: heroScroll });
+  gsap.to('.planet--c', { yPercent: -140, ease: 'none', scrollTrigger: heroScroll });
+  gsap.to('.planet--d', { yPercent: 120, xPercent: -30, ease: 'none', scrollTrigger: heroScroll });
+  gsap.to('.stars--a', { yPercent: 12, ease: 'none', scrollTrigger: heroScroll });
+  gsap.to('.stars--b', { yPercent: 24, ease: 'none', scrollTrigger: heroScroll });
+
+  // Generic reveals: animate in when scrolling down AND when coming back up,
+  // and ease out softly once an element leaves the viewport.
   ScrollTrigger.batch('[data-reveal]', {
-    start: 'top 88%',
-    once: true,
-    onEnter: (batch) => gsap.fromTo(batch,
-      { y: 40, autoAlpha: 0 },
+    start: 'top 90%',
+    end: 'bottom 8%',
+    onEnter: (els) => gsap.fromTo(els, { y: 48, autoAlpha: 0 },
       { y: 0, autoAlpha: 1, duration: 1, ease: 'expo.out', stagger: 0.08, overwrite: true }),
+    onEnterBack: (els) => gsap.fromTo(els, { y: -40, autoAlpha: 0 },
+      { y: 0, autoAlpha: 1, duration: 0.9, ease: 'expo.out', stagger: 0.06, overwrite: true }),
+    onLeave: (els) => gsap.to(els, { y: -32, autoAlpha: 0, duration: 0.5, ease: 'power2.in', overwrite: true }),
+    onLeaveBack: (els) => gsap.to(els, { y: 48, autoAlpha: 0, duration: 0.5, ease: 'power2.in', overwrite: true }),
   });
 
-  // Project cards: clip-path reveal on the screenshot
+  // Project cards: clip-path reveal on the screenshot, replayed in both scroll directions
   $$('.project').forEach((card) => {
-    const tl = gsap.timeline({ scrollTrigger: { trigger: card, start: 'top 85%', once: true } });
-    tl.fromTo(card, { y: 60, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 1, ease: 'expo.out' })
-      .fromTo($('.project__media img', card),
+    const img = $('.project__media img', card);
+    const body = $$('.project__body > *', card);
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(card, { y: 70, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.9, ease: 'expo.out' })
+      .fromTo(img,
         { clipPath: 'inset(0 0 100% 0)', scale: 1.15 },
-        { clipPath: 'inset(0 0 0% 0)', scale: 1, duration: 1.3, ease: 'expo.out', clearProps: 'transform' }, 0.1)
-      .fromTo($$('.project__body > *', card),
+        { clipPath: 'inset(0 0 0% 0)', scale: 1, duration: 1.2, ease: 'expo.out' }, 0.1)
+      .fromTo(body,
         { y: 20, autoAlpha: 0 },
-        { y: 0, autoAlpha: 1, duration: 0.8, ease: 'power3.out', stagger: 0.06 }, 0.25);
+        { y: 0, autoAlpha: 1, duration: 0.7, ease: 'power3.out', stagger: 0.06 }, 0.25);
+    ScrollTrigger.create({
+      trigger: card,
+      start: 'top 88%',
+      end: 'bottom 6%',
+      onEnter: () => tl.timeScale(1).play(),
+      onEnterBack: () => tl.timeScale(1).play(),
+      onLeave: () => tl.timeScale(2).reverse(),
+      onLeaveBack: () => tl.timeScale(2).reverse(),
+    });
   });
 
   // Timeline progress line
