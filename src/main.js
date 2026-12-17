@@ -70,26 +70,6 @@ function initMotion() {
     scrollTrigger: { trigger: '.hero', start: 'center center', end: 'bottom top', scrub: true },
   });
 
-  // Planets: slow float + orbit drift, then scroll-linked parallax (transforms only)
-  const floats = [
-    ['.planet--a', { y: -18, x: 10, rotate: 2 }, 7],
-    ['.planet--b', { y: 22, x: -14 }, 9],
-    ['.planet--c', { y: -16, x: 10 }, 6],
-    ['.planet--d', { y: 14, x: -8 }, 11],
-  ];
-  floats.forEach(([sel, vars, dur]) => {
-    gsap.to(sel, { ...vars, duration: dur, ease: 'sine.inOut', yoyo: true, repeat: -1 });
-  });
-  gsap.to('.orbit--a', { rotate: 360, duration: 120, ease: 'none', repeat: -1 });
-  gsap.to('.orbit--b', { rotate: -360, duration: 90, ease: 'none', repeat: -1 });
-  const heroScroll = { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: 0.6 };
-  gsap.to('.planet--a', { yPercent: 60, scale: 1.25, ease: 'none', scrollTrigger: heroScroll });
-  gsap.to('.planet--b', { yPercent: -80, xPercent: 40, ease: 'none', scrollTrigger: heroScroll });
-  gsap.to('.planet--c', { yPercent: -140, ease: 'none', scrollTrigger: heroScroll });
-  gsap.to('.planet--d', { yPercent: 120, xPercent: -30, ease: 'none', scrollTrigger: heroScroll });
-  gsap.to('.stars--a', { yPercent: 12, ease: 'none', scrollTrigger: heroScroll });
-  gsap.to('.stars--b', { yPercent: 24, ease: 'none', scrollTrigger: heroScroll });
-
   // Generic reveals: animate in when scrolling down AND when coming back up,
   // and ease out softly once an element leaves the viewport.
   ScrollTrigger.batch('[data-reveal]', {
