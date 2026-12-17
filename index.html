@@ -34,6 +34,7 @@
     <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2L9 8.5Z" fill="currentColor"/></symbol>
     <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M4.5 9h3v11h-3V9Zm1.5-5a1.75 1.75 0 1 1 0 3.5A1.75 1.75 0 0 1 6 4Zm4 5h2.9v1.5h.04c.4-.76 1.380-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.6V20h-3v-5.3c0-1.26-.02-2.9-1.76-2.9-1.77 0-2.04 1.38-2.04 2.8V20H10V9Z" fill="currentColor"/></symbol>
     <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.370-1.34-3.37-1.34-.45-1.16-1.1-1.46-1.1-1.46-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.090.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" fill="currentColor"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
   </svg>
 
@@ -80,6 +81,16 @@
     <section class="hero" id="top">
       <div class="hero__bg" aria-hidden="true">
         <img class="hero__sphere" src="/assets/hero-sphere.webp" alt="" />
+        <div class="planets">
+          <span class="stars stars--a"></span>
+          <span class="stars stars--b"></span>
+          <i class="planet planet--a"><b></b></i>
+          <i class="planet planet--b"></i>
+          <i class="planet planet--c"></i>
+          <i class="planet planet--d"></i>
+          <i class="orbit orbit--a"></i>
+          <i class="orbit orbit--b"></i>
+        </div>
         <div class="hero__glow"></div>
         <div class="hero__grid"></div>
       </div>
@@ -109,8 +120,8 @@
         </div>
 
         <dl class="hero__stats" data-hero>
-          <div><dt><span data-count="10">10</span></dt><dd>productos desplegados</dd></div>
-          <div><dt><span data-count="4">4</span></dt><dd>hackathons</dd></div>
+          <div><dt><span data-count="11">11</span></dt><dd>productos desplegados</dd></div>
+          <div><dt><span data-count="8">8</span></dt><dd>hackathons</dd></div>
           <div><dt><span data-count="9">9</span></dt><dd>certificaciones</dd></div>
           <div><dt>Décimo</dt><dd>superior en Tecsup</dd></div>
         </dl>
@@ -152,7 +163,7 @@
           </p>
           <p data-reveal>
             Trabajo con Scrum y Kanban, lideré el equipo de diseño UX/UI de un proyecto académico y competí en
-            cuatro hackathons en equipos multidisciplinarios. Uso agentes de IA como Claude Code para
+            ocho hackathons en equipos multidisciplinarios. Uso agentes de IA como Claude Code para
             prototipar, depurar y llevar a producción en menos tiempo, sin dejar de entender cada línea.
           </p>
 
@@ -173,7 +184,7 @@
           <div>
             <p class="eyebrow" data-reveal>02 — Proyectos</p>
             <h2 class="section__title" data-reveal>Productos en producción</h2>
-            <p class="section__sub" data-reveal>Diez productos desplegados y abiertos al público, entre proyectos propios, de hackathon y trabajos para clientes. Cada uno resuelve un problema concreto.</p>
+            <p class="section__sub" data-reveal>Once productos desplegados y abiertos al público: trabajos para clientes, simulaciones, proyectos de hackathon y productos propios. Cada uno resuelve un problema concreto.</p>
           </div>
 
           <div class="filters" role="group" aria-label="Filtrar proyectos" data-reveal>
@@ -185,78 +196,33 @@
         </div>
 
         <div class="project-grid" id="project-grid">
-          <!-- ContaAI -->
-          <article class="project project--wide" data-tags="ia plataforma">
-            <a class="project__media" href="https://contaai-mu.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-              <div class="browser"><i></i><i></i><i></i><span>contaai-mu.vercel.app</span></div>
-              <img src="/assets/projects/contaai.jpg" alt="" loading="lazy" width="1200" height="750" />
+          <!-- Casa Vista Oceana -->
+          <article class="project project--wide" data-tags="plataforma">
+            <a class="project__media" href="https://vistaoceana.net/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+              <div class="browser"><i></i><i></i><i></i><span>vistaoceana.net</span></div>
+              <img src="/assets/projects/vistaoceana.jpg" alt="" loading="lazy" width="1200" height="750" />
             </a>
             <div class="project__body">
-              <p class="project__kicker">Fintech · Gemma 4 Challenge, DEV.to 2026</p>
-              <h3 class="project__title">ContaAI</h3>
-              <p class="project__desc">Asistente contable para contadores y MYPEs peruanas. Lee facturas y boletas con OCR, extrae RUC, montos y fechas, y clasifica cada comprobante en su cuenta del PCGE usando Google Gemma 4. Soporta varias empresas por cuenta con datos aislados.</p>
-              <ul class="tags"><li>Next.js</li><li>Gemma 4</li><li>OCR</li><li>Multiempresa</li></ul>
-              <a class="project__link" href="https://contaai-mu.vercel.app/" target="_blank" rel="noopener noreferrer">Ver en vivo <svg class="icon"><use href="#i-external"/></svg></a>
+              <p class="project__kicker">Freelance · Cliente en Costa Rica</p>
+              <h3 class="project__title">Casa Vista Oceana</h3>
+              <p class="project__desc">Sitio de una villa de lujo con vista al océano en Manuel Antonio, optimizado para SEO y rendimiento, con disponibilidad conectada a Google Calendar. Incluye un panel de administración para tarifas por temporada, fechas bloqueadas y metadatos SEO.</p>
+              <ul class="tags"><li>SEO</li><li>Google Calendar</li><li>Panel admin</li><li>SQLite</li></ul>
+              <a class="project__link" href="https://vistaoceana.net/" target="_blank" rel="noopener noreferrer">Ver en vivo <svg class="icon"><use href="#i-external"/></svg></a>
             </div>
           </article>
 
-          <!-- ChillDrive -->
-          <article class="project" data-tags="ia">
-            <a class="project__media" href="https://chill-drive.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-              <div class="browser"><i></i><i></i><i></i><span>chill-drive.vercel.app</span></div>
-              <img src="/assets/projects/chilldrive.jpg" alt="" loading="lazy" width="1200" height="750" />
+          <!-- Casa Tres Lapas -->
+          <article class="project project--wide" data-tags="plataforma">
+            <a class="project__media" href="https://casatreslapas.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+              <div class="browser"><i></i><i></i><i></i><span>casatreslapas.vercel.app</span></div>
+              <img src="/assets/projects/casatreslapas.jpg" alt="" loading="lazy" width="1200" height="750" />
             </a>
             <div class="project__body">
-              <p class="project__kicker">Visión computacional · Feria Innovadora Tecsup</p>
-              <h3 class="project__title">ChillDrive</h3>
-              <p class="project__desc">Monitoreo de conductores de flotas. La IA detecta frenadas bruscas, aceleraciones, giros y uso del celular en el dispositivo, en menos de un segundo y sin internet, y asigna un puntaje de 0 a 100 canjeable por premios de aliados.</p>
-              <ul class="tags"><li>Visión computacional</li><li>Offline-first</li><li>Next.js</li></ul>
-              <a class="project__link" href="https://chill-drive.vercel.app/" target="_blank" rel="noopener noreferrer">Ver en vivo <svg class="icon"><use href="#i-external"/></svg></a>
-            </div>
-          </article>
-
-          <!-- Qillqa -->
-          <article class="project" data-tags="ia educacion">
-            <a class="project__media" href="https://qillqa.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-              <div class="browser"><i></i><i></i><i></i><span>qillqa.vercel.app</span></div>
-              <img src="/assets/projects/qillqa.jpg" alt="" loading="lazy" width="1200" height="750" />
-            </a>
-            <div class="project__body">
-              <p class="project__kicker">EdTech · Hackathon NEXIA 2026, GDG Arequipa</p>
-              <h3 class="project__title">Qillqa</h3>
-              <p class="project__desc">Copiloto pedagógico que se integra al aula virtual del colegio. A partir de la ficha de cada alumno y la sesión de clase, genera clubes y actividades personalizadas sin que el docente salga de su plataforma.</p>
-              <ul class="tags"><li>IA generativa</li><li>Educación</li><li>Integración LMS</li></ul>
-              <a class="project__link" href="https://qillqa.vercel.app/" target="_blank" rel="noopener noreferrer">Ver en vivo <svg class="icon"><use href="#i-external"/></svg></a>
-            </div>
-          </article>
-
-          <!-- EchoTrap -->
-          <article class="project project--wide" data-tags="ia">
-            <a class="project__media" href="https://echo-trap-web.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-              <div class="browser"><i></i><i></i><i></i><span>echo-trap-web.vercel.app</span></div>
-              <img src="/assets/projects/echotrap.jpg" alt="" loading="lazy" width="1200" height="750" />
-            </a>
-            <div class="project__body">
-              <p class="project__kicker">Ciberseguridad · Audio e IA</p>
-              <h3 class="project__title">EchoTrap</h3>
-              <p class="project__desc">Detector de estafas telefónicas con voz clonada por IA. Analiza la llamada en tiempo real, indica si la voz es sintética y avisa a un contacto de confianza cuando la conversación se vuelve peligrosa. No requiere registro.</p>
-              <ul class="tags"><li>Detección de deepfakes</li><li>Tiempo real</li><li>Next.js</li></ul>
-              <a class="project__link" href="https://echo-trap-web.vercel.app/" target="_blank" rel="noopener noreferrer">Ver en vivo <svg class="icon"><use href="#i-external"/></svg></a>
-            </div>
-          </article>
-
-          <!-- TalentoPrueba -->
-          <article class="project" data-tags="ia plataforma">
-            <a class="project__media" href="https://mvp-talentoperu.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-              <div class="browser"><i></i><i></i><i></i><span>mvp-talentoperu.vercel.app</span></div>
-              <img src="/assets/projects/talentoprueba.jpg" alt="" loading="lazy" width="1200" height="750" />
-            </a>
-            <div class="project__body">
-              <p class="project__kicker">Empleabilidad · Búsqueda de talento</p>
-              <h3 class="project__title">TalentoPrueba</h3>
-              <p class="project__desc">Plataforma donde estudiantes y egresados peruanos resuelven retos reales de empresas. La IA evalúa cada entrega y construye un Perfil de Evidencia verificado que los reclutadores pueden consultar.</p>
-              <ul class="tags"><li>Next.js</li><li>Evaluación con IA</li><li>MVP</li></ul>
-              <a class="project__link" href="https://mvp-talentoperu.vercel.app/" target="_blank" rel="noopener noreferrer">Ver en vivo <svg class="icon"><use href="#i-external"/></svg></a>
+              <p class="project__kicker">Freelance · Cliente en Costa Rica</p>
+              <h3 class="project__title">Casa Tres Lapas</h3>
+              <p class="project__desc">Sitio bilingüe (inglés y español) para una casa vacacional en Manuel Antonio, Costa Rica. Galería, calendario público de disponibilidad, solicitudes de reserva con aviso por correo y despliegue automatizado desde GitHub.</p>
+              <ul class="tags"><li>Next.js</li><li>Supabase</li><li>Bilingüe</li><li>Docker</li></ul>
+              <a class="project__link" href="https://casatreslapas.vercel.app/" target="_blank" rel="noopener noreferrer">Ver en vivo <svg class="icon"><use href="#i-external"/></svg></a>
             </div>
           </article>
 
@@ -275,6 +241,66 @@
             </div>
           </article>
 
+          <!-- Alerta en la Mina -->
+          <article class="project" data-tags="educacion">
+            <a class="project__media" href="https://3-d-simulator-mina.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+              <div class="browser"><i></i><i></i><i></i><span>3-d-simulator-mina.vercel.app</span></div>
+              <img src="/assets/projects/mina.jpg" alt="" loading="lazy" width="1200" height="750" />
+            </a>
+            <div class="project__body">
+              <p class="project__kicker">Simulación 3D · Seguridad minera</p>
+              <h3 class="project__title">Alerta en la Mina</h3>
+              <p class="project__desc">Simulador 3D interactivo para aprender protocolos de seguridad en minería mediante escenarios guiados de toma de decisiones. Cada decisión cambia el desenlace del incidente, con un motor de eventos y evaluación práctica.</p>
+              <ul class="tags"><li>React</li><li>Three.js</li><li>TypeScript</li><li>Simulación</li></ul>
+              <a class="project__link" href="https://3-d-simulator-mina.vercel.app/" target="_blank" rel="noopener noreferrer">Probar la simulación <svg class="icon"><use href="#i-external"/></svg></a>
+            </div>
+          </article>
+
+          <!-- ChillSpace -->
+          <article class="project project--wide" data-tags="ia plataforma">
+            <a class="project__media" href="https://chillspaceperu.vercel.app/app" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+              <div class="browser"><i></i><i></i><i></i><span>chillspaceperu.vercel.app</span></div>
+              <img src="/assets/projects/chillspace.jpg" alt="" loading="lazy" width="1200" height="750" />
+            </a>
+            <div class="project__body">
+              <p class="project__kicker">Datos satelitales · NASA Space Apps Challenge 2026</p>
+              <h3 class="project__title">ChillSpace</h3>
+              <p class="project__desc">Calendario de quemas armonizado para cada uno de los 1849 distritos del Perú. Une las detecciones de los satélites MODIS y VIIRS (NASA FIRMS) en una sola serie comparable de 26 años, para que el salto de 2012 no se confunda con más fuego, y señala los meses atípicos y los distritos a priorizar en prevención.</p>
+              <ul class="tags"><li>React</li><li>NASA FIRMS</li><li>Datos satelitales</li><li>Mapa 3D</li></ul>
+              <a class="project__link" href="https://chillspaceperu.vercel.app/app" target="_blank" rel="noopener noreferrer">Ver en vivo <svg class="icon"><use href="#i-external"/></svg></a>
+            </div>
+          </article>
+
+          <!-- ContaAI -->
+          <article class="project" data-tags="ia plataforma">
+            <a class="project__media" href="https://contaai-mu.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+              <div class="browser"><i></i><i></i><i></i><span>contaai-mu.vercel.app</span></div>
+              <img src="/assets/projects/contaai.jpg" alt="" loading="lazy" width="1200" height="750" />
+            </a>
+            <div class="project__body">
+              <p class="project__kicker">Fintech · Gemma 4 Challenge, DEV.to 2026</p>
+              <h3 class="project__title">ContaAI</h3>
+              <p class="project__desc">Asistente contable para contadores y MYPEs peruanas. Lee facturas y boletas con OCR, extrae RUC, montos y fechas, y clasifica cada comprobante en su cuenta del PCGE usando Google Gemma 4. Soporta varias empresas por cuenta con datos aislados.</p>
+              <ul class="tags"><li>Next.js</li><li>Gemma 4</li><li>OCR</li><li>Multiempresa</li></ul>
+              <a class="project__link" href="https://contaai-mu.vercel.app/" target="_blank" rel="noopener noreferrer">Ver en vivo <svg class="icon"><use href="#i-external"/></svg></a>
+            </div>
+          </article>
+
+          <!-- EchoTrap -->
+          <article class="project" data-tags="ia">
+            <a class="project__media" href="https://echo-trap-web.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+              <div class="browser"><i></i><i></i><i></i><span>echo-trap-web.vercel.app</span></div>
+              <img src="/assets/projects/echotrap.jpg" alt="" loading="lazy" width="1200" height="750" />
+            </a>
+            <div class="project__body">
+              <p class="project__kicker">Ciberseguridad · Audio e IA</p>
+              <h3 class="project__title">EchoTrap</h3>
+              <p class="project__desc">Detector de estafas telefónicas con voz clonada por IA. Analiza la llamada en tiempo real, indica si la voz es sintética y avisa a un contacto de confianza cuando la conversación se vuelve peligrosa. No requiere registro.</p>
+              <ul class="tags"><li>Detección de deepfakes</li><li>Tiempo real</li><li>Next.js</li></ul>
+              <a class="project__link" href="https://echo-trap-web.vercel.app/" target="_blank" rel="noopener noreferrer">Ver en vivo <svg class="icon"><use href="#i-external"/></svg></a>
+            </div>
+          </article>
+
           <!-- Pronto -->
           <article class="project project--wide" data-tags="ia plataforma">
             <a class="project__media" href="https://pronto-web-delta.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
@@ -290,48 +316,48 @@
             </div>
           </article>
 
-          <!-- Casa Tres Lapas -->
-          <article class="project" data-tags="plataforma">
-            <a class="project__media" href="https://casatreslapas.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-              <div class="browser"><i></i><i></i><i></i><span>casatreslapas.vercel.app</span></div>
-              <img src="/assets/projects/casatreslapas.jpg" alt="" loading="lazy" width="1200" height="750" />
+          <!-- Qillqa -->
+          <article class="project" data-tags="ia educacion">
+            <a class="project__media" href="https://qillqa.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+              <div class="browser"><i></i><i></i><i></i><span>qillqa.vercel.app</span></div>
+              <img src="/assets/projects/qillqa.jpg" alt="" loading="lazy" width="1200" height="750" />
             </a>
             <div class="project__body">
-              <p class="project__kicker">Freelance · Cliente en Costa Rica</p>
-              <h3 class="project__title">Casa Tres Lapas</h3>
-              <p class="project__desc">Sitio bilingüe (inglés y español) para una casa vacacional en Manuel Antonio, Costa Rica. Galería, calendario público de disponibilidad, solicitudes de reserva con aviso por correo y despliegue automatizado desde GitHub.</p>
-              <ul class="tags"><li>Next.js</li><li>Supabase</li><li>Bilingüe</li><li>Docker</li></ul>
-              <a class="project__link" href="https://casatreslapas.vercel.app/" target="_blank" rel="noopener noreferrer">Ver en vivo <svg class="icon"><use href="#i-external"/></svg></a>
+              <p class="project__kicker">EdTech · Hackathon NEXIA 2026, GDG Arequipa</p>
+              <h3 class="project__title">Qillqa</h3>
+              <p class="project__desc">Copiloto pedagógico que se integra al aula virtual del colegio. A partir de la ficha de cada alumno y la sesión de clase, genera clubes y actividades personalizadas sin que el docente salga de su plataforma.</p>
+              <ul class="tags"><li>IA generativa</li><li>Educación</li><li>Integración LMS</li></ul>
+              <a class="project__link" href="https://qillqa.vercel.app/" target="_blank" rel="noopener noreferrer">Ver en vivo <svg class="icon"><use href="#i-external"/></svg></a>
             </div>
           </article>
 
-          <!-- Casa Vista Oceana -->
-          <article class="project" data-tags="plataforma">
-            <a class="project__media" href="https://vistaoceana.net/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-              <div class="browser"><i></i><i></i><i></i><span>vistaoceana.net</span></div>
-              <img src="/assets/projects/vistaoceana.jpg" alt="" loading="lazy" width="1200" height="750" />
+          <!-- ChillDrive -->
+          <article class="project" data-tags="ia">
+            <a class="project__media" href="https://chill-drive.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+              <div class="browser"><i></i><i></i><i></i><span>chill-drive.vercel.app</span></div>
+              <img src="/assets/projects/chilldrive.jpg" alt="" loading="lazy" width="1200" height="750" />
             </a>
             <div class="project__body">
-              <p class="project__kicker">Freelance · Cliente en Costa Rica</p>
-              <h3 class="project__title">Casa Vista Oceana</h3>
-              <p class="project__desc">Sitio de una villa de lujo con vista al océano en Manuel Antonio, optimizado para SEO y rendimiento, con disponibilidad conectada a Google Calendar. Incluye un panel de administración para tarifas por temporada, fechas bloqueadas y metadatos SEO.</p>
-              <ul class="tags"><li>SEO</li><li>Google Calendar</li><li>Panel admin</li><li>SQLite</li></ul>
-              <a class="project__link" href="https://vistaoceana.net/" target="_blank" rel="noopener noreferrer">Ver en vivo <svg class="icon"><use href="#i-external"/></svg></a>
+              <p class="project__kicker">Visión computacional · Feria Innovadora Tecsup</p>
+              <h3 class="project__title">ChillDrive</h3>
+              <p class="project__desc">Monitoreo de conductores de flotas. La IA detecta frenadas bruscas, aceleraciones, giros y uso del celular en el dispositivo, en menos de un segundo y sin internet, y asigna un puntaje de 0 a 100 canjeable por premios de aliados.</p>
+              <ul class="tags"><li>Visión computacional</li><li>Offline-first</li><li>Next.js</li></ul>
+              <a class="project__link" href="https://chill-drive.vercel.app/" target="_blank" rel="noopener noreferrer">Ver en vivo <svg class="icon"><use href="#i-external"/></svg></a>
             </div>
           </article>
 
-          <!-- Alerta en la Mina -->
-          <article class="project project--wide" data-tags="educacion">
-            <a class="project__media" href="https://3-d-simulator-mina.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-              <div class="browser"><i></i><i></i><i></i><span>3-d-simulator-mina.vercel.app</span></div>
-              <img src="/assets/projects/mina.jpg" alt="" loading="lazy" width="1200" height="750" />
+          <!-- TalentoPrueba -->
+          <article class="project project--wide" data-tags="ia plataforma">
+            <a class="project__media" href="https://mvp-talentoperu.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+              <div class="browser"><i></i><i></i><i></i><span>mvp-talentoperu.vercel.app</span></div>
+              <img src="/assets/projects/talentoprueba.jpg" alt="" loading="lazy" width="1200" height="750" />
             </a>
             <div class="project__body">
-              <p class="project__kicker">Simulación 3D · Seguridad minera</p>
-              <h3 class="project__title">Alerta en la Mina</h3>
-              <p class="project__desc">Simulador 3D interactivo para aprender protocolos de seguridad en minería mediante escenarios guiados de toma de decisiones. Cada decisión cambia el desenlace del incidente, con un motor de eventos y evaluación práctica.</p>
-              <ul class="tags"><li>React</li><li>Three.js</li><li>TypeScript</li><li>Simulación</li></ul>
-              <a class="project__link" href="https://3-d-simulator-mina.vercel.app/" target="_blank" rel="noopener noreferrer">Probar la simulación <svg class="icon"><use href="#i-external"/></svg></a>
+              <p class="project__kicker">Empleabilidad · Búsqueda de talento</p>
+              <h3 class="project__title">TalentoPrueba</h3>
+              <p class="project__desc">Plataforma donde estudiantes y egresados peruanos resuelven retos reales de empresas. La IA evalúa cada entrega y construye un Perfil de Evidencia verificado que los reclutadores pueden consultar.</p>
+              <ul class="tags"><li>Next.js</li><li>Evaluación con IA</li><li>MVP</li></ul>
+              <a class="project__link" href="https://mvp-talentoperu.vercel.app/" target="_blank" rel="noopener noreferrer">Ver en vivo <svg class="icon"><use href="#i-external"/></svg></a>
             </div>
           </article>
         </div>
@@ -416,12 +442,6 @@
               <p class="timeline__role">Líder de diseño UX/UI</p>
               <p>Coordiné al equipo de diseño y desarrollo del módulo de alquileres. Prototipé en Figma los formularios y tablas de registro, participé en el análisis de requerimientos y en los diagramas entidad-relación, y mantuve alineados a diseñadores y desarrolladores.</p>
             </li>
-            <li class="timeline__item" data-reveal>
-              <time>Mar. 2024 — Dic. 2026</time>
-              <h3>Tecsup · Diseño y Desarrollo de Software</h3>
-              <p class="timeline__role">Formación profesional · décimo superior</p>
-              <p>Carrera técnica con enfoque en ingeniería de software, bases de datos, desarrollo web y móvil, y metodologías ágiles.</p>
-            </li>
           </ol>
         </div>
       </div>
@@ -434,11 +454,41 @@
           <div>
             <p class="eyebrow" data-reveal>04 — Comunidad</p>
             <h2 class="section__title" data-reveal>Hackathons y eventos</h2>
-            <p class="section__sub" data-reveal>Donde aprendo a entregar bajo presión, en equipo y con gente de otras disciplinas.</p>
+            <p class="section__sub" data-reveal>Ocho hackathons y varios eventos donde aprendo a entregar bajo presión, en equipo y con gente de otras disciplinas.</p>
           </div>
         </div>
 
         <div class="event-grid">
+          <article class="event" data-reveal>
+            <p class="event__meta"><span>Nov. 2026</span><span><svg class="icon"><use href="#i-pin"/></svg> Perú</span></p>
+            <h3>Stellar Codember Perú 2026</h3>
+            <p class="event__role">Buildathon · equipo Pronto</p>
+            <p>Desarrollamos Pronto, un prototipo en Stellar Testnet para que pequeños proveedores cobren facturas por adelantado: contrato inteligente Soroban y API con arquitectura hexagonal.</p>
+          </article>
+          <article class="event" data-reveal>
+            <p class="event__meta"><span>Oct. 2026</span><span><svg class="icon"><use href="#i-pin"/></svg> Arequipa</span></p>
+            <h3>NASA Space Apps Challenge 2026</h3>
+            <p class="event__role">Reto 9 · equipo ChillSpace</p>
+            <p>Construimos ChillSpace, un calendario de quemas que armoniza las detecciones satelitales MODIS y VIIRS de la NASA para los 1849 distritos del Perú.</p>
+          </article>
+          <article class="event event--highlight" data-reveal>
+            <p class="event__meta"><span>Oct. 2026</span><span><svg class="icon"><use href="#i-pin"/></svg> Lima</span></p>
+            <h3>HackAndes</h3>
+            <p class="event__role">4.º lugar · 746 de 1000 puntos</p>
+            <p>Reto de ingeniería inversa: descubrir el modelo de precios oculto de un lodge de montaña con solo 25 consultas y sin acceso al código.</p>
+          </article>
+          <article class="event" data-reveal>
+            <p class="event__meta"><span>Ago. 2026</span><span>Virtual</span></p>
+            <h3>Ingeniería Sin Fronteras</h3>
+            <p class="event__role">IEEE WIE UNSA · certificado de reconocimiento</p>
+            <p>Jornada académica y ciclo de charlas sobre ingeniería con impacto social.</p>
+          </article>
+          <article class="event" data-reveal>
+            <p class="event__meta"><span>Jul. 2026</span><span><svg class="icon"><use href="#i-pin"/></svg> Arequipa</span></p>
+            <h3>FLIT 2026 · Hackathon</h3>
+            <p class="event__role">Participante</p>
+            <p>Desarrollamos un modelo que analiza cuándo la papa está por deteriorarse o en mal estado.</p>
+          </article>
           <article class="event" data-reveal>
             <p class="event__meta"><span>Jul. 2026</span><span><svg class="icon"><use href="#i-pin"/></svg> Arequipa</span></p>
             <h3>FLIT 2026</h3>
@@ -451,29 +501,29 @@
             <p class="event__role">Participante · ACM Student Chapter UNSA</p>
             <p>Evento de la comunidad de datos e inteligencia artificial organizado por el Comité de IA de ACM UNSA.</p>
           </article>
-          <article class="event event--highlight" data-reveal>
+          <article class="event" data-reveal>
             <p class="event__meta"><span>Jun. 2026</span><span><svg class="icon"><use href="#i-pin"/></svg> Arequipa</span></p>
             <h3>Hackathon NEXIA 2026</h3>
             <p class="event__role">Equipo QILLQA · Google Developer Groups</p>
-            <p>Construimos Qillqa, un copiloto pedagógico con IA, en un equipo multidisciplinario de la comunidad GDG Arequipa.</p>
+            <p>Construimos Qillqa, un agente de IA que guía a niños que aprenden otros idiomas y les da recursos, en un equipo multidisciplinario de GDG Arequipa.</p>
           </article>
           <article class="event" data-reveal>
             <p class="event__meta"><span>Abr. 2026</span><span><svg class="icon"><use href="#i-pin"/></svg> Arequipa</span></p>
             <h3>Hackathon Jebi 2026</h3>
             <p class="event__role">Participante · powered by FLIT</p>
-            <p>Propuesta tecnológica en equipo durante la hackathon realizada en la Universidad La Salle.</p>
+            <p>Propuesta tecnológica en equipo que combinó datos e inteligencia artificial, en la Universidad La Salle.</p>
           </article>
           <article class="event" data-reveal>
+            <p class="event__meta"><span>2026</span><span>Virtual</span></p>
+            <h3>The Realtime Hackathon</h3>
+            <p class="event__role">Participante</p>
+            <p>Con el SDK de Pipecat desarrollamos un proyecto en tiempo real donde modelos de IA compiten en tareas de prompting.</p>
+          </article>
+          <article class="event event--highlight" data-reveal>
             <p class="event__meta"><span>Oct. — Nov. 2025</span><span><svg class="icon"><use href="#i-pin"/></svg> Lima</span></p>
             <h3>Perú Hub Digital Universitario</h3>
-            <p class="event__role">Cyber Challenge · representando a Tecsup</p>
+            <p class="event__role">2.º lugar nacional · Cyber Challenge, representando a Tecsup</p>
             <p>Hackathon de ciberseguridad «Roba el control, no los datos». Propuse una solución para prevenir fraudes en dispositivos móviles.</p>
-          </article>
-          <article class="event" data-reveal>
-            <p class="event__meta"><span>Ago. 2026</span><span>Virtual</span></p>
-            <h3>Ingeniería Sin Fronteras</h3>
-            <p class="event__role">IEEE WIE UNSA · certificado de reconocimiento</p>
-            <p>Jornada académica y ciclo de charlas sobre ingeniería con impacto social.</p>
           </article>
         </div>
       </div>
@@ -535,6 +585,11 @@
           </div>
         </div>
 
+        <h3 class="certs__title" data-reveal>Formación</h3>
+        <ul class="certs">
+          <li data-reveal><span class="certs__name">Diseño y Desarrollo de Software · décimo superior de la promoción</span><span class="certs__org">Tecsup · Arequipa</span><span class="certs__date">Mar. 2024 — Dic. 2026</span></li>
+        </ul>
+
         <h3 class="certs__title" data-reveal>Certificaciones</h3>
         <ul class="certs">
           <li data-reveal><span class="certs__name">Claude Code in Action</span><span class="certs__org">Anthropic</span><span class="certs__date">Mar. 2026</span></li>
@@ -567,7 +622,8 @@
         </div>
 
         <ul class="contact__links" data-reveal>
-          <li><a href="https://wa.me/51937395614" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-whatsapp"/></svg> WhatsApp · +51 937 395 614</a></li>
+          <li><a href="tel:+51926236887"><svg class="icon"><use href="#i-phone"/></svg> Llamar · +51 926 236 887</a></li>
+          <li><a href="https://wa.me/51926236887" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-whatsapp"/></svg> WhatsApp · +51 926 236 887</a></li>
           <li><a href="https://www.linkedin.com/in/abril-pino" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-linkedin"/></svg> LinkedIn</a></li>
           <li><a href="https://github.com/jorgeabrilpino-hash" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-github"/></svg> GitHub</a></li>
         </ul>
