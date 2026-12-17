@@ -1,6 +1,7 @@
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Flip } from 'gsap/Flip';
+import { initSpace } from './space.js';
 
 gsap.registerPlugin(ScrollTrigger, Flip);
 
@@ -89,6 +90,17 @@ function initMotion() {
       .fromTo($$('.project__body > *', card),
         { y: 20, autoAlpha: 0 },
         { y: 0, autoAlpha: 1, duration: 0.8, ease: 'power3.out', stagger: 0.06 }, 0.25);
+  });
+
+  // Featured (wide) project cards: gentle parallax on the screenshot while scrolling
+  // in both directions.
+  $$('.project--wide').forEach((card) => {
+    const media = $('.project__media img', card);
+    if (!media) return;
+    gsap.fromTo(media, { yPercent: -5 }, {
+      yPercent: 5, ease: 'none',
+      scrollTrigger: { trigger: card, start: 'top bottom', end: 'bottom top', scrub: true },
+    });
   });
 
   // Timeline progress line
@@ -257,6 +269,13 @@ initNav();
 initMobileMenu();
 initFilters();
 initCopyEmail();
+
+try {
+  const space = $('#space');
+  if (space) initSpace(space, { reduceMotion });
+} catch (err) {
+  console.error('[space] background disabled after error', err);
+}
 
 if (!reduceMotion) {
   try {
